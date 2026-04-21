@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data — keep folder, ignore files
+data/*.csv
+data/*.npy
+data/*.npz
+data/*.h5
+
+# Saved models
+models/*.h5
+models/*.keras
+models/*.pb
+models/saved_model/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Streamlit
+.streamlit/
+
+# Misc
+*.log

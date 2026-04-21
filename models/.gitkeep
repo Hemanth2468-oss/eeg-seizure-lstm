@@ -1,0 +1,2 @@
+# Trained model files are saved here (git-ignored).
+# Run src/train.py to generate eeg_lstm_model.h5
