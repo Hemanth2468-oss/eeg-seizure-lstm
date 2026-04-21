@@ -9,7 +9,7 @@ The dataset is **not included** in this repository due to its size and licensing
 1. Visit the UCI ML Repository:  
    https://archive.ics.uci.edu/ml/datasets/Epileptic+Seizure+Recognition
 
-2. Download `data.csv` and place it here, renaming to:
+2. Download `Epileptic Seizure Recognition.csv` and place it here, renaming to:
 
    ```
    data/Epileptic Seizure Recognition.csv
